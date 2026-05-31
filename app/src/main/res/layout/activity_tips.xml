@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/bee_tips"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/nature_green"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Use Neem-based pesticides which are less toxic to bees.\n\n2. Spray during late evening when bees are not foraging.\n\n3. Avoid spraying on flowers that are in full bloom.\n\n4. Communicate with local beekeepers before large-scale spraying."
+            android:textSize="16sp"
+            android:lineSpacingExtra="8dp" />
+
+    </LinearLayout>
+</ScrollView>

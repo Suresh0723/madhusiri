@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Madhu-Siri</string>
+    <string name="bee_farmer_harmony">Bee-Farmer Harmony</string>
+    <string name="hive_map">📍 Hive Map</string>
+    <string name="hive_map_desc">See where the bees are in the village.</string>
+    <string name="spraying_today">📢 Spraying Today (Farmer)</string>
+    <string name="health_check">🍯 Health Check</string>
+    <string name="health_check_desc">Track hive health and honey production.</string>
+    <string name="bee_tips">🌿 Bee-Friendly Tips</string>
+    <string name="bee_tips_desc">Guide on safe pesticides for bees.</string>
+    <string name="add_hive">Add Hive</string>
+</resources>

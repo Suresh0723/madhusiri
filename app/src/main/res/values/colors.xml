@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="honey_primary">#FFB300</color>
+    <color name="honey_secondary">#FFC107</color>
+    <color name="nature_green">#4CAF50</color>
+    <color name="leaf_green">#8BC34A</color>
+    <color name="background_cream">#FFFDE7</color>
+</resources>
